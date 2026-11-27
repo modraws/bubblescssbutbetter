@@ -274,6 +274,11 @@ instead of the previous hardcode. No AI has been used for the actual styling wha
             max-width: 566px;
             width: calc(100% - 34px);
         }
+        [class*="embed_"] {
+            .embedVideo_XyW1ZT {
+                    min-width: max-content;
+                }
+        }
         .container_BOOBu- {
             min-width: unset;
         }
