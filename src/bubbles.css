@@ -228,7 +228,7 @@ instead of the previous hardcode. No AI has been used for the actual styling wha
     a span {
         color: var(--bubblescss-forwardlinkcolour) !important;
     }
-    .container_rc97-L, [class*="embed__"], .button_9OQtot, code, [class*="blockquoteDivider__"] {
+    .grid_XyW1ZT, [class*="embed__"], .button_9OQtot, code, [class*="blockquoteDivider__"] {
         background: var(--bubblescss-forwardembedcolour);
     }
 }
