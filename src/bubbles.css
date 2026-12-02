@@ -275,7 +275,7 @@ instead of the previous hardcode. No AI has been used for the actual styling wha
             width: calc(100% - 34px);
         }
         [class*="embed_"] {
-            .embedVideo_XyW1ZT {
+            .embedMedia_XyW1ZT {
                     min-width: max-content;
                 }
         }
@@ -366,7 +366,7 @@ instead of the previous hardcode. No AI has been used for the actual styling wha
                         float: right;
                     }
                 }
-                [class*="embedVideo"] {
+                [class*="embedMedia"] {
                     justify-self: end;
                     min-width: max-content !important;
                     width: fit-content;
