@@ -158,6 +158,12 @@ instead of the previous hardcode. No AI has been used for the actual styling wha
     display: none !important;
 }
 
+[class*="embed_"] {
+    .embedMedia_XyW1ZT {
+        min-width: max-content;
+    }
+}
+
 [class*="messageListItem_"][data-is-self="true"] {
     [class*="message_"] {
         [class*="contents_"]>[class*="messageContent_"] {
@@ -273,11 +279,6 @@ instead of the previous hardcode. No AI has been used for the actual styling wha
             align-self: end !important;
             max-width: 566px;
             width: calc(100% - 34px);
-        }
-        [class*="embed_"] {
-            .embedMedia_XyW1ZT {
-                    min-width: max-content;
-                }
         }
         .container_BOOBu- {
             min-width: unset;
