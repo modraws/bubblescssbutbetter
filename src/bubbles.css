@@ -160,7 +160,6 @@ instead of the previous hardcode. No AI has been used for the actual styling wha
 
 [class*="embed_"] {
     [class*="embedMedia"] {
-        justify-self: end;
         min-width: max-content !important;
     }
 }
@@ -284,6 +283,11 @@ instead of the previous hardcode. No AI has been used for the actual styling wha
         .container_BOOBu- {
             min-width: unset;
         }
+        [class*="embed_"] {
+            [class*="embedMedia"] {
+                min-width: max-content !important;
+            }
+        }
     }
     [class*="footerContainer_"] {
         width: fit-content;
@@ -360,12 +364,10 @@ instead of the previous hardcode. No AI has been used for the actual styling wha
             [class*="embed_"] {
                 min-width: fit-content;
                 width: 100%;
-                [class*="imageContent"] {
-                    justify-self: end;
-                    width: 100%;
-                    div {
-                        width: auto;
-                        float: right;
+                [class*="embed_"] {
+                    [class*="embedMedia"] {
+                        justify-self: end;
+                        min-width: max-content !important;
                     }
                 }
             }
@@ -479,8 +481,9 @@ instead of the previous hardcode. No AI has been used for the actual styling wha
             justify-items: end;
             [class*="embed_"] {
                 min-width:100%;
-                [class*="imageContent"] {
+                [class*="embedMedia"] {
                     justify-self: end;
+                    min-width: max-content !important;
                 }
             }
         }
