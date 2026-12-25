@@ -361,15 +361,17 @@ instead of the previous hardcode. No AI has been used for the actual styling wha
         
         .container_YUQhib {
             justify-items: end;
+            [class*="stickerContainer_"] {
+                justify-self: end;
+                min-width: max-content !important;
+            }
             [class*="embed_"] {
                 min-width: fit-content;
                 width: 100%;
-                [class*="embed_"] {
                     [class*="embedMedia"] {
                         justify-self: end;
                         min-width: max-content !important;
                     }
-                }
             }
             .container_g2fiji {
                 justify-self: end;
