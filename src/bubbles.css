@@ -38,7 +38,7 @@ instead of the previous hardcode. No AI has been used for the actual styling wha
     overflow-wrap: anywhere;
 }
 
-[class*="buttonContainer__"]:not([class*="buttonContainer_"]) {
+[class*="buttonContainer_"] {
     right: 20px;
     .container_V_VY9Q {
         padding: 0 64px;
